@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - complementary [ref=e6]:
+      - button [ref=e7]:
+        - img [ref=e8]
+      - generic [ref=e10]:
+        - img "hero" [ref=e12]
+        - link "Add Patients" [ref=e14] [cursor=pointer]:
+          - /url: "#/patient/add"
+          - generic [ref=e15]:
+            - img [ref=e17]
+            - generic [ref=e19]: Add Patients
+        - navigation [ref=e20]:
+          - generic [ref=e21]:
+            - link "Home Home" [ref=e22] [cursor=pointer]:
+              - /url: "#/dashboard"
+              - img "Home" [ref=e23]
+              - generic [ref=e24]: Home
+            - link "Achievements Achievements" [ref=e25] [cursor=pointer]:
+              - /url: "#/achievement-ui"
+              - img "Achievements" [ref=e26]
+              - generic [ref=e27]: Achievements
+            - link "Help & Support Help & Support" [ref=e28] [cursor=pointer]:
+              - /url: "#/help"
+              - img "Help & Support" [ref=e29]
+              - generic [ref=e30]: Help & Support
+            - link "Educational Videos Educational Videos" [ref=e31] [cursor=pointer]:
+              - /url: "#/educational-videos"
+              - img "Educational Videos" [ref=e32]
+              - generic [ref=e33]: Educational Videos
+            - link "Settings Settings" [ref=e34] [cursor=pointer]:
+              - /url: "#/settings"
+              - img "Settings" [ref=e35]
+              - generic [ref=e36]: Settings
+            - link "About us About us" [ref=e37] [cursor=pointer]:
+              - /url: "#/about-us"
+              - img "About us" [ref=e38]
+              - generic [ref=e39]: About us
+        - navigation [ref=e41]:
+          - generic [ref=e42] [cursor=pointer]:
+            - img [ref=e43]
+            - generic [ref=e44]: Log-out
+    - main [ref=e45]:
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - generic [ref=e54]:
+            - generic:
+              - generic:
+                - img "search"
+            - combobox "Patient Search" [ref=e55]
+          - generic [ref=e57]:
+            - img "Location" [ref=e58]
+            - generic [ref=e59]: Telemedicine Clinic 1
+          - generic [ref=e60]:
+            - link "Notification" [ref=e61] [cursor=pointer]:
+              - /url: "#/notifications"
+              - img "Notification" [ref=e62]
+            - link "Profile" [ref=e63] [cursor=pointer]:
+              - /url: "#/profile"
+              - img "Profile" [ref=e64]
+        - generic [ref=e65]:
+          - navigation "Breadcrumb" [ref=e66]:
+            - list [ref=e67]:
+              - listitem [ref=e68]:
+                - link "Dashboard" [ref=e69] [cursor=pointer]:
+                  - /url: "#/dashboard"
+              - listitem [ref=e70]:
+                - generic [ref=e71]: ">"
+                - button "Add Patient" [ref=e72] [cursor=pointer]
+              - listitem [ref=e73]:
+                - generic [ref=e74]: ">"
+                - button "Patient Details" [ref=e75] [cursor=pointer]
+              - listitem [ref=e76]:
+                - generic [ref=e77]: ">"
+                - button "Start Visit" [ref=e78] [cursor=pointer]
+              - listitem [ref=e79]:
+                - generic [ref=e80]: ">"
+                - button "Vitals" [ref=e81] [cursor=pointer]
+              - listitem [ref=e82]:
+                - generic [ref=e83]: ">"
+                - generic [ref=e84]: Visit Reason
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img "Ayu Loader" [ref=e89]
+              - text: Start Visit
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - text: Automation Test1796136071235567
+                - generic [ref=e93]: 26 • M
+              - generic [ref=e94]: "2/4 Visit Reason : Leg knee or hip pain"
+            - generic [ref=e97]:
+              - generic [ref=e98]: Assessment Progress
+              - generic [ref=e99]: LIVE
+              - generic [ref=e101]: 0%
+            - generic [ref=e124]:
+              - img "Question Icon" [ref=e126]
+              - generic [ref=e128]:
+                - paragraph [ref=e129]: Leg knee or hip pain questions
+                - paragraph [ref=e130]: Question 1/13
+                - generic [ref=e131]:
+                  - generic [ref=e132]: Which part of the leg or hip do you feel pain?*
+                  - generic [ref=e133]: Select one or more
+                  - generic [ref=e134]:
+                    - button "Right leg" [ref=e135] [cursor=pointer]:
+                      - generic [ref=e136]: Right leg
+                    - button "Left leg" [ref=e137] [cursor=pointer]:
+                      - generic [ref=e138]: Left leg
+                    - button "Hip" [ref=e139] [cursor=pointer]:
+                      - generic [ref=e140]: Hip
+                - generic [ref=e144]:
+                  - img [ref=e145]
+                  - generic [ref=e147]:
+                    - generic [ref=e148]:
+                      - generic [ref=e149]: Right leg
+                      - generic [ref=e150]: Select one or more
+                      - generic [ref=e151]:
+                        - button "Hip" [ref=e152] [cursor=pointer]:
+                          - generic [ref=e153]: Hip
+                        - button "Buttock" [ref=e154] [cursor=pointer]:
+                          - generic [ref=e155]: Buttock
+                        - button "Thigh" [ref=e156] [cursor=pointer]:
+                          - generic [ref=e157]: Thigh
+                        - button "Knee" [active] [ref=e158] [cursor=pointer]:
+                          - generic [ref=e159]: Knee
+                        - button "Calf" [ref=e160] [cursor=pointer]:
+                          - generic [ref=e161]: Calf
+                    - generic [ref=e165]:
+                      - img [ref=e166]
+                      - generic [ref=e169]:
+                        - generic [ref=e170]: Knee
+                        - generic [ref=e171]: Select one or more
+                        - generic [ref=e172]:
+                          - button "Site of knee pain" [ref=e173] [cursor=pointer]:
+                            - generic [ref=e174]: Site of knee pain
+                          - button "Swelling" [ref=e175] [cursor=pointer]:
+                            - generic [ref=e176]: Swelling
+                - button "Submit" [ref=e178] [cursor=pointer]
+  - region "Notifications Alt+T"
+```

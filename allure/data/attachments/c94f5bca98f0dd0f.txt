@@ -1,0 +1,37 @@
+Smoke test, level "assessment" (Verify_Full_Assessment_Completes)
+Started 2026-12-01 14:22, running for 52m52s
+
+PROTOCOL                  RESULT    TESTS  PASSED  FAILED  TIME    NOTE
+Abdominal Distention      PASS      1      1       0       0m49s   
+Abdominal Pain            PASS      1      1       0       1m12s   
+Abnormal Bleeding         PASS      1      1       0       2m17s   
+Animal Bites              PASS      1      1       0       1m50s   
+Back And Neck Pain        PASS      1      1       0       1m44s   
+Breast Complaints         PASS      1      1       0       1m50s   
+Burns                     PASS      1      1       0       1m37s   
+Cold And Sneezing         PASS      1      1       0       1m31s   
+Constipation              PASS      1      1       0       1m38s   
+Cough                     PASS      1      1       0       1m41s   
+Diarrhea                  PASS      1      1       0       1m29s   
+Difficulty Swallowing     PASS      1      1       0       1m30s   
+Dyspepsia                 PASS      1      1       0       1m42s   
+Ear Pain                  PASS      1      1       0       1m22s   
+Fatigue General Weakness  PASS      1      1       0       1m46s   
+Fever                     PASS      1      1       0       2m10s   
+Fever And Rash            PASS      1      1       0       2m24s   
+Foot Ankle Pain           PASS      1      1       0       1m46s   
+Genital Disease           PASS      1      1       0       1m38s   
+Headache                  PASS      1      1       0       1m47s   
+Hypertension Follow Up    PASS      1      1       0       1m37s   
+Hypertension Screening    PASS      1      1       0       1m25s   
+Jaundice                  PASS      1      1       0       1m23s   
+Leg Knee Hip Pain         PASS      1      1       0       1m42s   
+Lymph Node Enlargement    PASS      1      1       0       1m37s   
+Numbness                  PASS      1      1       0       1m45s   
+Oral Pain                 PASS      1      1       0       1m36s   
+Palpitations              PASS      1      1       0       1m44s   
+Red Or Painful Eye        PASS      1      1       0       1m35s   
+Shoulder Arm Hand Pain    PASS      1      1       0       1m48s   
+Vomiting                  PASS      1      1       0       1m43s   
+
+31 of 31 protocols fully passed. Tests: 31 run, 31 passed, 0 failed.
