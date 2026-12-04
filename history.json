@@ -1,15 +1,5 @@
 [
   {
-    "run": 66,
-    "date": "2026-10-26",
-    "passed": 1014,
-    "failed": 83,
-    "flaky": 1,
-    "skipped": 0,
-    "total": 1098,
-    "duration": 102198586
-  },
-  {
     "run": 67,
     "date": "2026-10-27",
     "passed": 1050,
@@ -443,6 +433,51 @@
       "Oedema": 100,
       "Oral Pain": 100,
       "Red or Painful Eye": 100
+    }
+  },
+  {
+    "run": 87,
+    "date": "2026-12-04",
+    "passed": 2017,
+    "failed": 100,
+    "flaky": 2,
+    "skipped": 0,
+    "total": 2119,
+    "duration": 196175956,
+    "protocols": {
+      "Lymph Node Enlargement": 79.7,
+      "Constipation": 80.8,
+      "Vomiting": 84.1,
+      "Abnormal Bleeding": 89.4,
+      "Abdominal Pain": 86.7,
+      "Numbness, Tingling, Sensory loss": 90.5,
+      "Shoulder, Arm or Hand Pain": 93,
+      "Fever & Rash": 93.2,
+      "Palpitations": 94.1,
+      "Cough": 94.9,
+      "Jaundice": 95.2,
+      "Abdominal Distention": 95.7,
+      "Fever": 97.2,
+      "Burns": 97.6,
+      "Back & Neck Pain": 98.3,
+      "Leg, Knee or Hip Pain": 98.5,
+      "Animal Bites & Insect Stings": 100,
+      "Breast Complaints": 100,
+      "Cold, Sneezing": 100,
+      "Diarrhea": 100,
+      "Difficulty Swallowing": 100,
+      "Dyspepsia": 100,
+      "Ear Pain": 100,
+      "Fatigue & General Weakness": 100,
+      "Foot or Ankle Pain": 100,
+      "Genital Disease (Female)": 100,
+      "Headache": 100,
+      "Hypertension Follow Up": 100,
+      "Hypertension Screening": 100,
+      "Oedema": 100,
+      "Oral Pain": 100,
+      "Red or Painful Eye": 100,
+      "Weight Gain": 100
     }
   }
 ]

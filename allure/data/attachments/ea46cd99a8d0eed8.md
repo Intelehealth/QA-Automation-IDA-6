@@ -1,0 +1,345 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - complementary [ref=e6]:
+      - button [ref=e7]:
+        - img [ref=e8]
+      - generic [ref=e10]:
+        - img "hero" [ref=e12]
+        - link "Add Patients" [ref=e14] [cursor=pointer]:
+          - /url: "#/patient/add"
+          - generic [ref=e15]:
+            - img [ref=e17]
+            - generic [ref=e19]: Add Patients
+        - navigation [ref=e20]:
+          - generic [ref=e21]:
+            - link "Home Home" [ref=e22] [cursor=pointer]:
+              - /url: "#/dashboard"
+              - img "Home" [ref=e23]
+              - generic [ref=e24]: Home
+            - link "Achievements Achievements" [ref=e25] [cursor=pointer]:
+              - /url: "#/achievement-ui"
+              - img "Achievements" [ref=e26]
+              - generic [ref=e27]: Achievements
+            - link "Help & Support Help & Support" [ref=e28] [cursor=pointer]:
+              - /url: "#/help"
+              - img "Help & Support" [ref=e29]
+              - generic [ref=e30]: Help & Support
+            - link "Educational Videos Educational Videos" [ref=e31] [cursor=pointer]:
+              - /url: "#/educational-videos"
+              - img "Educational Videos" [ref=e32]
+              - generic [ref=e33]: Educational Videos
+            - link "Settings Settings" [ref=e34] [cursor=pointer]:
+              - /url: "#/settings"
+              - img "Settings" [ref=e35]
+              - generic [ref=e36]: Settings
+            - link "About us About us" [ref=e37] [cursor=pointer]:
+              - /url: "#/about-us"
+              - img "About us" [ref=e38]
+              - generic [ref=e39]: About us
+        - navigation [ref=e41]:
+          - generic [ref=e42] [cursor=pointer]:
+            - img [ref=e43]
+            - generic [ref=e44]: Log-out
+    - main [ref=e45]:
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - generic [ref=e54]:
+            - generic:
+              - generic:
+                - img "search"
+            - combobox "Patient Search" [ref=e55]
+          - generic [ref=e57]:
+            - img "Location" [ref=e58]
+            - generic [ref=e59]: Telemedicine Clinic 1
+          - generic [ref=e60]:
+            - link "Notification" [ref=e61] [cursor=pointer]:
+              - /url: "#/notifications"
+              - img "Notification" [ref=e62]
+            - link "Profile" [ref=e63] [cursor=pointer]:
+              - /url: "#/profile"
+              - img "Profile" [ref=e64]
+        - generic [ref=e65]:
+          - navigation "Breadcrumb" [ref=e66]:
+            - list [ref=e67]:
+              - listitem [ref=e68]:
+                - link "Dashboard" [ref=e69] [cursor=pointer]:
+                  - /url: "#/dashboard"
+              - listitem [ref=e70]:
+                - generic [ref=e71]: ">"
+                - button "Add Patient" [ref=e72] [cursor=pointer]
+              - listitem [ref=e73]:
+                - generic [ref=e74]: ">"
+                - button "Patient Details" [ref=e75] [cursor=pointer]
+              - listitem [ref=e76]:
+                - generic [ref=e77]: ">"
+                - button "Start Visit" [ref=e78] [cursor=pointer]
+              - listitem [ref=e79]:
+                - generic [ref=e80]: ">"
+                - button "Vitals" [ref=e81] [cursor=pointer]
+              - listitem [ref=e82]:
+                - generic [ref=e83]: ">"
+                - generic [ref=e84]: Visit Reason
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img "Ayu Loader" [ref=e89]
+              - text: Start Visit
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - text: Automation Test1796386405845604
+                - generic [ref=e93]: 26 • F
+              - generic [ref=e94]: "2/4 Visit Reason : Abdominal Pain"
+            - generic [ref=e97]:
+              - generic [ref=e98]: Assessment Progress
+              - generic [ref=e99]: LIVE
+              - generic [ref=e101]: 54%
+            - generic [ref=e122]:
+              - generic [ref=e125]:
+                - img "Answered" [ref=e128]
+                - generic [ref=e130]:
+                  - button "Edit answer" [ref=e131]:
+                    - img "Edit" [ref=e132]
+                  - generic [ref=e133]:
+                    - paragraph [ref=e134]: Which part of the abdomen do you feel pain?*
+                    - paragraph [ref=e135]: All over
+              - generic [ref=e138]:
+                - img "Answered" [ref=e141]
+                - generic [ref=e143]:
+                  - button "Edit answer" [ref=e144]:
+                    - img "Edit" [ref=e145]
+                  - generic [ref=e146]:
+                    - paragraph [ref=e147]: Does the pain move to other parts of the body?*
+                    - paragraph [ref=e148]: Does not move
+              - generic [ref=e151]:
+                - img "Answered" [ref=e154]
+                - generic [ref=e156]:
+                  - button "Edit answer" [ref=e157]:
+                    - img "Edit" [ref=e158]
+                  - generic [ref=e159]:
+                    - paragraph [ref=e160]: Since when have you had this symptom?*
+                    - paragraph [ref=e161]: 3 hours
+              - generic [ref=e164]:
+                - img "Answered" [ref=e167]
+                - generic [ref=e169]:
+                  - button "Edit answer" [ref=e170]:
+                    - img "Edit" [ref=e171]
+                  - generic [ref=e172]:
+                    - paragraph [ref=e173]: How did the pain start?
+                    - paragraph [ref=e174]: Gradual
+              - generic [ref=e177]:
+                - img "Answered" [ref=e180]
+                - generic [ref=e182]:
+                  - button "Edit answer" [ref=e183]:
+                    - img "Edit" [ref=e184]
+                  - generic [ref=e185]:
+                    - paragraph [ref=e186]: What time of the day do you feel the pain?
+                    - paragraph [ref=e187]: Morning
+              - generic [ref=e190]:
+                - img "Answered" [ref=e193]
+                - generic [ref=e195]:
+                  - button "Edit answer" [ref=e196]:
+                    - img "Edit" [ref=e197]
+                  - generic [ref=e198]:
+                    - paragraph [ref=e199]: Character of the pain*
+                    - paragraph [ref=e200]: Constant
+              - generic [ref=e203]:
+                - img "Answered" [ref=e206]
+                - generic [ref=e208]:
+                  - button "Edit answer" [ref=e209]:
+                    - img "Edit" [ref=e210]
+                  - generic [ref=e211]:
+                    - paragraph [ref=e212]: How severe is the pain?*
+                    - paragraph [ref=e213]: Mild, 1-3
+              - generic [ref=e216]:
+                - img "Question Icon" [ref=e218]
+                - generic [ref=e220]:
+                  - paragraph [ref=e221]: Abdominal Pain questions
+                  - paragraph [ref=e222]: Question 8/13
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: Do you have the following symptom(s)?*
+                    - text: Select yes or no
+                    - generic [ref=e226]:
+                      - generic [ref=e227]: 1. Nausea
+                      - generic [ref=e228]:
+                        - button "yes Yes" [ref=e229] [cursor=pointer]:
+                          - img "yes" [ref=e231]
+                          - text: "Yes"
+                        - button "no No" [ref=e232] [cursor=pointer]:
+                          - img "no" [ref=e234]
+                          - text: "No"
+                    - generic [ref=e236]:
+                      - generic [ref=e237]: 2. Vomiting
+                      - generic [ref=e238]:
+                        - button "yes Yes" [ref=e239] [cursor=pointer]:
+                          - img "yes" [ref=e241]
+                          - text: "Yes"
+                        - button "no No" [ref=e242] [cursor=pointer]:
+                          - img "no" [ref=e244]
+                          - text: "No"
+                    - generic [ref=e246]:
+                      - generic [ref=e247]: 3. Anorexia
+                      - generic [ref=e248]:
+                        - button "yes Yes" [ref=e249] [cursor=pointer]:
+                          - img "yes" [ref=e251]
+                          - text: "Yes"
+                        - button "no No" [ref=e252] [cursor=pointer]:
+                          - img "no" [ref=e254]
+                          - text: "No"
+                    - generic [ref=e256]:
+                      - generic [ref=e257]: 4. Diarrhea
+                      - generic [ref=e258]:
+                        - button "yes Yes" [ref=e259] [cursor=pointer]:
+                          - img "yes" [ref=e261]
+                          - text: "Yes"
+                        - button "no No" [ref=e262] [cursor=pointer]:
+                          - img "no" [ref=e264]
+                          - text: "No"
+                    - generic [ref=e266]:
+                      - generic [ref=e267]: 5. Constipation
+                      - generic [ref=e268]:
+                        - button "yes Yes" [ref=e269] [cursor=pointer]:
+                          - img "yes" [ref=e271]
+                          - text: "Yes"
+                        - button "no No" [ref=e272] [cursor=pointer]:
+                          - img "no" [ref=e274]
+                          - text: "No"
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: 6. Fever
+                      - generic [ref=e278]:
+                        - button "yes Yes" [ref=e279] [cursor=pointer]:
+                          - img "yes" [ref=e281]
+                          - text: "Yes"
+                        - button "no No" [ref=e282] [cursor=pointer]:
+                          - img "no" [ref=e284]
+                          - text: "No"
+                    - generic [ref=e286]:
+                      - generic [ref=e287]: 7. Abdominal distention/Bloating
+                      - generic [ref=e288]:
+                        - button "yes Yes" [ref=e289] [cursor=pointer]:
+                          - img "yes" [ref=e291]
+                          - text: "Yes"
+                        - button "no No" [ref=e292] [cursor=pointer]:
+                          - img "no" [ref=e294]
+                          - text: "No"
+                    - generic [ref=e296]:
+                      - generic [ref=e297]: 8. Belching/Burping
+                      - generic [ref=e298]:
+                        - button "yes Yes" [ref=e299] [cursor=pointer]:
+                          - img "yes" [ref=e301]
+                          - text: "Yes"
+                        - button "no No" [ref=e302] [cursor=pointer]:
+                          - img "no" [ref=e304]
+                          - text: "No"
+                    - generic [ref=e306]:
+                      - generic [ref=e307]: 9. Passing gas
+                      - generic [ref=e308]:
+                        - button "yes Yes" [ref=e309] [cursor=pointer]:
+                          - img "yes" [ref=e311]
+                          - text: "Yes"
+                        - button "no No" [ref=e312] [cursor=pointer]:
+                          - img "no" [ref=e314]
+                          - text: "No"
+                    - generic [ref=e316]:
+                      - generic [ref=e317]: 10. Change in appetite
+                      - generic [ref=e318]:
+                        - button "yes Yes" [ref=e319] [cursor=pointer]:
+                          - img "yes" [ref=e321]
+                          - text: "Yes"
+                        - button "no No" [ref=e322] [cursor=pointer]:
+                          - img "no" [ref=e324]
+                          - text: "No"
+                    - generic [ref=e326]:
+                      - generic [ref=e327]: 11. Color change in stool [describe]
+                      - generic [ref=e328]:
+                        - button "yes Yes" [ref=e329] [cursor=pointer]:
+                          - img "yes" [ref=e331]
+                          - text: "Yes"
+                        - button "no No" [ref=e332] [cursor=pointer]:
+                          - img "no" [ref=e334]
+                          - text: "No"
+                    - generic [ref=e336]:
+                      - generic [ref=e337]: 12. Blood in stool
+                      - generic [ref=e338]:
+                        - button "yes Yes" [ref=e339] [cursor=pointer]:
+                          - img "yes" [ref=e341]
+                          - text: "Yes"
+                        - button "no No" [ref=e342] [cursor=pointer]:
+                          - img "no" [ref=e344]
+                          - text: "No"
+                    - generic [ref=e346]:
+                      - generic [ref=e347]: 13. Change in frequency of urination [describe]
+                      - generic [ref=e348]:
+                        - button "yes Yes" [ref=e349] [cursor=pointer]:
+                          - img "yes" [ref=e351]
+                          - text: "Yes"
+                        - button "no No" [ref=e352] [cursor=pointer]:
+                          - img "no" [ref=e354]
+                          - text: "No"
+                    - generic [ref=e356]:
+                      - generic [ref=e357]: 14. Color change in urine [describe]
+                      - generic [ref=e358]:
+                        - button "yes Yes" [ref=e359] [cursor=pointer]:
+                          - img "yes" [ref=e361]
+                          - text: "Yes"
+                        - button "no No" [ref=e362] [cursor=pointer]:
+                          - img "no" [ref=e364]
+                          - text: "No"
+                    - generic [ref=e366]:
+                      - generic [ref=e367]: 15. Hiccups
+                      - generic [ref=e368]:
+                        - button "yes Yes" [ref=e369] [cursor=pointer]:
+                          - img "yes" [ref=e371]
+                          - text: "Yes"
+                        - button "no No" [ref=e372] [cursor=pointer]:
+                          - img "no" [ref=e374]
+                          - text: "No"
+                    - generic [ref=e376]:
+                      - generic [ref=e377]: 16. Restlessness
+                      - generic [ref=e378]:
+                        - button "yes Yes" [ref=e379] [cursor=pointer]:
+                          - img "yes" [ref=e381]
+                          - text: "Yes"
+                        - button "no No" [ref=e382] [cursor=pointer]:
+                          - img "no" [ref=e384]
+                          - text: "No"
+                    - generic [ref=e386]:
+                      - generic [ref=e387]: 17. Injury
+                      - generic [ref=e388]:
+                        - button "yes Yes" [ref=e389] [cursor=pointer]:
+                          - img "yes" [ref=e391]
+                          - text: "Yes"
+                        - button "no No" [ref=e392] [cursor=pointer]:
+                          - img "no" [ref=e394]
+                          - text: "No"
+                    - generic [ref=e396]:
+                      - generic [ref=e397]: 18. Breathlessness
+                      - generic [ref=e398]:
+                        - button "yes Yes" [ref=e399] [cursor=pointer]:
+                          - img "yes" [ref=e401]
+                          - text: "Yes"
+                        - button "no No" [active] [ref=e402] [cursor=pointer]:
+                          - img "no" [ref=e404]
+                          - text: "No"
+                    - generic [ref=e406]:
+                      - generic [ref=e407]: 19. Vaginal discharge [describe]
+                      - generic [ref=e408]:
+                        - button "yes Yes" [ref=e409] [cursor=pointer]:
+                          - img "yes" [ref=e411]
+                          - text: "Yes"
+                        - button "no No" [ref=e412] [cursor=pointer]:
+                          - img "no" [ref=e414]
+                          - text: "No"
+                    - generic [ref=e416]:
+                      - generic [ref=e417]: 20. Other [describe]
+                      - generic [ref=e418]:
+                        - button "yes Yes" [ref=e419] [cursor=pointer]:
+                          - img "yes" [ref=e421]
+                          - text: "Yes"
+                        - button "no No" [ref=e422] [cursor=pointer]:
+                          - img "no" [ref=e424]
+                          - text: "No"
+                  - button "Submit" [ref=e426] [cursor=pointer]
+  - region "Notifications Alt+T"
+```
