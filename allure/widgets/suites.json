@@ -1,1 +1,1 @@
-{"total":1,"items":[{"uid":"36c900977e1d8b81a2c6893cc82bfc01","name":"chromium","statistic":{"failed":96,"broken":4,"skipped":0,"passed":2019,"unknown":0,"total":2119}}]}
+{"total":1,"items":[{"uid":"36c900977e1d8b81a2c6893cc82bfc01","name":"chromium","statistic":{"failed":99,"broken":4,"skipped":0,"passed":2072,"unknown":0,"total":2175}}]}
