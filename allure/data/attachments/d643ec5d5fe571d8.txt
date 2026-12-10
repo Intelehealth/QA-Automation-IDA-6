@@ -1,0 +1,7 @@
+where      : Family history = Yes should ask for the disease name
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 7/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","No","Yes","Parents","Grand parents","Sibling","Aunt/uncle","Other (Describe)","Submit"]
+paragraphs : ["Which ear is affected?*","Left ear","Since when have you had this symptom?*","3 hours","How did the symptom start?*","Very sudden","Do you have the following symptom(s)?*","Patient denies","Headache, Vertigo, Imbalance, Muscle weakness, Ear discharge*, Feeling of fullness in the ear, Fever, Ear pain, Itching, Ringing in ears, Paresthesia, Other [describe].","Have you ever had h/o head injury/trauma","No","Have you ever taken any of the following drugs?","Streptomycin","Disorders of hearing questions","Question 7/9","Question 1/10","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\"","textarea[textarea] placeholder=\"Describe...\""]
+page end   : tigo, Imbalance, Muscle weakness, Ear discharge*, Feeling of fullness in the ear, Fever, Ear pain, Itching, Ringing in ears, Paresthesia, Other [describe]. Have you ever had h/o head injury/trauma No Have you ever taken any of the following drugs? Streptomycin Disorders of hearing questions Question 7/9 Has any family member had a similar problem?* Select any one No Yes Family member Select any one Parents Grand parents Sibling Aunt/uncle Other (Describe) Disease name, if known (Describe) Submit
