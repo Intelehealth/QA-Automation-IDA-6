@@ -1,0 +1,7 @@
+where      : option "Currently pregnant" not offered
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 1/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Urine color change","Abnormal urine volume*","Dysuria","Increase in Frequency/urgency","Voiding difficulty","Sense of incomplete voiding","Urinary incontinence","Married","Not married","Coughing","Sneezing","Exercise","Continuous (No provocative factor)","Other (Describe)","Submit"]
+paragraphs : ["Urine disturbance questions","Question 1/9","Question 1/10","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\""]
+page end   : ssessment Progress LIVE 0% Urine disturbance questions Question 1/9 Describe the urinary disturbance you are experiencing* Select one or more Urine color change Abnormal urine volume* Dysuria Increase in Frequency/urgency Voiding difficulty Sense of incomplete voiding Urinary incontinence Marital status Select any one Married Not married Does the symptom start with the following situation(s)? Select one or more Coughing Sneezing Exercise Continuous (No provocative factor) Other (Describe) Submit
