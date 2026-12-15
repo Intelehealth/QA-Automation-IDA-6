@@ -1,0 +1,359 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - complementary [ref=e6]:
+      - button [ref=e7]
+      - generic [ref=e8]:
+        - img "hero" [ref=e10]
+        - link "Add Patients" [ref=e12] [cursor=pointer]:
+          - /url: "#/patient/add"
+          - generic [ref=e15]: Add Patients
+        - navigation [ref=e16]:
+          - generic [ref=e17]:
+            - link "Home Home" [ref=e18] [cursor=pointer]:
+              - /url: "#/dashboard"
+              - img "Home" [ref=e19]
+              - generic [ref=e20]: Home
+            - link "Achievements Achievements" [ref=e21] [cursor=pointer]:
+              - /url: "#/achievement-ui"
+              - img "Achievements" [ref=e22]
+              - generic [ref=e23]: Achievements
+            - link "Help & Support Help & Support" [ref=e24] [cursor=pointer]:
+              - /url: "#/help"
+              - img "Help & Support" [ref=e25]
+              - generic [ref=e26]: Help & Support
+            - link "Educational Videos Educational Videos" [ref=e27] [cursor=pointer]:
+              - /url: "#/educational-videos"
+              - img "Educational Videos" [ref=e28]
+              - generic [ref=e29]: Educational Videos
+            - link "Settings Settings" [ref=e30] [cursor=pointer]:
+              - /url: "#/settings"
+              - img "Settings" [ref=e31]
+              - generic [ref=e32]: Settings
+            - link "About us About us" [ref=e33] [cursor=pointer]:
+              - /url: "#/about-us"
+              - img "About us" [ref=e34]
+              - generic [ref=e35]: About us
+        - navigation [ref=e37]:
+          - generic [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e40]: Log-out
+    - main [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e46]:
+          - generic [ref=e50]:
+            - generic:
+              - generic:
+                - img "search"
+            - combobox "Patient Search" [ref=e51]
+          - generic [ref=e53]:
+            - img "Location" [ref=e54]
+            - generic [ref=e55]: Telemedicine Clinic 1
+          - generic [ref=e56]:
+            - link "Notification" [ref=e57] [cursor=pointer]:
+              - /url: "#/notifications"
+              - img "Notification" [ref=e58]
+            - link "Profile" [ref=e59] [cursor=pointer]:
+              - /url: "#/profile"
+              - img "Profile" [ref=e60]
+        - generic [ref=e61]:
+          - navigation "Breadcrumb" [ref=e62]:
+            - list [ref=e63]:
+              - listitem [ref=e64]:
+                - link "Dashboard" [ref=e65] [cursor=pointer]:
+                  - /url: "#/dashboard"
+              - listitem [ref=e66]:
+                - generic [ref=e67]: ">"
+                - button "Add Patient" [ref=e68] [cursor=pointer]
+              - listitem [ref=e69]:
+                - generic [ref=e70]: ">"
+                - button "Patient Details" [ref=e71] [cursor=pointer]
+              - listitem [ref=e72]:
+                - generic [ref=e73]: ">"
+                - button "Start Visit" [ref=e74] [cursor=pointer]
+              - listitem [ref=e75]:
+                - generic [ref=e76]: ">"
+                - button "Vitals" [ref=e77] [cursor=pointer]
+              - listitem [ref=e78]:
+                - generic [ref=e79]: ">"
+                - generic [ref=e80]: Visit Reason
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - img "Ayu Loader" [ref=e85]
+              - text: Start Visit
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - text: Automation Test1797327853554857
+                - generic [ref=e89]: 26 • M
+              - generic [ref=e90]: "2/4 Visit Reason : Smell and taste disorder"
+            - generic [ref=e93]:
+              - generic [ref=e94]: Assessment Progress
+              - generic [ref=e95]: LIVE
+              - generic [ref=e97]: 43%
+            - generic [ref=e112]:
+              - generic [ref=e115]:
+                - img "Answered" [ref=e118]
+                - generic [ref=e120]:
+                  - button "Edit answer" [ref=e121]:
+                    - img "Edit" [ref=e122]
+                  - generic [ref=e123]:
+                    - paragraph [ref=e124]: Smell or Taste disorder*
+                    - paragraph [ref=e125]: Smell only
+              - generic [ref=e128]:
+                - img "Answered" [ref=e131]
+                - generic [ref=e133]:
+                  - button "Edit answer" [ref=e134]:
+                    - img "Edit" [ref=e135]
+                  - generic [ref=e136]:
+                    - paragraph [ref=e137]: Since when have you had this symptom?*
+                    - paragraph [ref=e138]: 3 hours
+              - generic [ref=e141]:
+                - img "Answered" [ref=e144]
+                - generic [ref=e146]:
+                  - button "Edit answer" [ref=e147]:
+                    - img "Edit" [ref=e148]
+                  - generic [ref=e149]:
+                    - paragraph [ref=e150]: How did the symptom start?*
+                    - paragraph [ref=e151]: Very sudden
+              - generic [ref=e154]:
+                - img "Question Icon" [ref=e156]
+                - generic [ref=e158]:
+                  - paragraph [ref=e159]: Smell and taste disorder questions
+                  - paragraph [ref=e160]: Question 4/7
+                  - generic [ref=e161]:
+                    - generic [ref=e162]: Do you have the following symptom(s)?*
+                    - text: Select yes or no
+                    - generic [ref=e164]:
+                      - generic [ref=e165]: 1. Muscle weakness
+                      - generic [ref=e166]:
+                        - button "yes Yes" [ref=e167] [cursor=pointer]:
+                          - img "yes" [ref=e169]
+                          - text: "Yes"
+                        - button "no No" [ref=e170] [cursor=pointer]:
+                          - img "no" [ref=e172]
+                          - text: "No"
+                    - generic [ref=e173]:
+                      - generic [ref=e174]:
+                        - generic [ref=e175]: 2. Paresthesia
+                        - generic [ref=e176]:
+                          - button "yes Yes" [active] [ref=e177] [cursor=pointer]:
+                            - img "yes" [ref=e179]
+                            - text: "Yes"
+                          - button "no No" [ref=e180] [cursor=pointer]:
+                            - img "no" [ref=e182]
+                            - text: "No"
+                      - generic [ref=e185]:
+                        - generic [ref=e186]:
+                          - img [ref=e187]
+                          - generic [ref=e190]:
+                            - generic [ref=e191]: Describe the abnormal sensation
+                            - generic [ref=e192]: Select any one
+                            - generic [ref=e193]:
+                              - button "Numbness" [ref=e194] [cursor=pointer]:
+                                - generic [ref=e195]: Numbness
+                              - button "Burning" [ref=e196] [cursor=pointer]:
+                                - generic [ref=e197]: Burning
+                              - button "Prickling" [ref=e198] [cursor=pointer]:
+                                - generic [ref=e199]: Prickling
+                              - button "Tingling" [ref=e200] [cursor=pointer]:
+                                - generic [ref=e201]: Tingling
+                              - button "Itching" [ref=e202] [cursor=pointer]:
+                                - generic [ref=e203]: Itching
+                              - button "Sensory loss" [ref=e204] [cursor=pointer]:
+                                - generic [ref=e205]: Sensory loss
+                              - button "Metallic taste" [ref=e206] [cursor=pointer]:
+                                - generic [ref=e207]: Metallic taste
+                              - button "Other (Describe)" [ref=e208] [cursor=pointer]:
+                                - generic [ref=e209]: Other (Describe)
+                        - generic [ref=e210]:
+                          - img [ref=e211]
+                          - generic [ref=e214]:
+                            - generic [ref=e215]: Does the sensation stay the same or is it gradually increasing?*
+                            - generic [ref=e216]: Select any one
+                            - generic [ref=e217]:
+                              - button "Stays the same (Static)" [ref=e218] [cursor=pointer]:
+                                - generic [ref=e219]: Stays the same (Static)
+                              - button "Gradually increasing (Progressive)" [ref=e220] [cursor=pointer]:
+                                - generic [ref=e221]: Gradually increasing (Progressive)
+                        - generic [ref=e222]:
+                          - img [ref=e223]
+                          - generic [ref=e226]:
+                            - generic [ref=e227]: Affected areas (Describe)
+                            - textbox "Affected areas (Describe)" [ref=e228]:
+                              - /placeholder: Describe...
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: 3. Difficulty hearing
+                      - generic [ref=e232]:
+                        - button "yes Yes" [ref=e233] [cursor=pointer]:
+                          - img "yes" [ref=e235]
+                          - text: "Yes"
+                        - button "no No" [ref=e236] [cursor=pointer]:
+                          - img "no" [ref=e238]
+                          - text: "No"
+                    - generic [ref=e240]:
+                      - generic [ref=e241]: 4. Visual impairment/Change in vision
+                      - generic [ref=e242]:
+                        - button "yes Yes" [ref=e243] [cursor=pointer]:
+                          - img "yes" [ref=e245]
+                          - text: "Yes"
+                        - button "no No" [ref=e246] [cursor=pointer]:
+                          - img "no" [ref=e248]
+                          - text: "No"
+                    - generic [ref=e250]:
+                      - generic [ref=e251]: 5. Slurred/slow speech
+                      - generic [ref=e252]:
+                        - button "yes Yes" [ref=e253] [cursor=pointer]:
+                          - img "yes" [ref=e255]
+                          - text: "Yes"
+                        - button "no No" [ref=e256] [cursor=pointer]:
+                          - img "no" [ref=e258]
+                          - text: "No"
+                    - generic [ref=e260]:
+                      - generic [ref=e261]: 6. Worsening in thought/daily activities
+                      - generic [ref=e262]:
+                        - button "yes Yes" [ref=e263] [cursor=pointer]:
+                          - img "yes" [ref=e265]
+                          - text: "Yes"
+                        - button "no No" [ref=e266] [cursor=pointer]:
+                          - img "no" [ref=e268]
+                          - text: "No"
+                    - generic [ref=e270]:
+                      - generic [ref=e271]: 7. Fever
+                      - generic [ref=e272]:
+                        - button "yes Yes" [ref=e273] [cursor=pointer]:
+                          - img "yes" [ref=e275]
+                          - text: "Yes"
+                        - button "no No" [ref=e276] [cursor=pointer]:
+                          - img "no" [ref=e278]
+                          - text: "No"
+                    - generic [ref=e280]:
+                      - generic [ref=e281]: 8. Cough
+                      - generic [ref=e282]:
+                        - button "yes Yes" [ref=e283] [cursor=pointer]:
+                          - img "yes" [ref=e285]
+                          - text: "Yes"
+                        - button "no No" [ref=e286] [cursor=pointer]:
+                          - img "no" [ref=e288]
+                          - text: "No"
+                    - generic [ref=e290]:
+                      - generic [ref=e291]: 9. Nasal discharge
+                      - generic [ref=e292]:
+                        - button "yes Yes" [ref=e293] [cursor=pointer]:
+                          - img "yes" [ref=e295]
+                          - text: "Yes"
+                        - button "no No" [ref=e296] [cursor=pointer]:
+                          - img "no" [ref=e298]
+                          - text: "No"
+                    - generic [ref=e300]:
+                      - generic [ref=e301]: 10. Nasal congestion/Stuffy nose
+                      - generic [ref=e302]:
+                        - button "yes Yes" [ref=e303] [cursor=pointer]:
+                          - img "yes" [ref=e305]
+                          - text: "Yes"
+                        - button "no No" [ref=e306] [cursor=pointer]:
+                          - img "no" [ref=e308]
+                          - text: "No"
+                    - generic [ref=e310]:
+                      - generic [ref=e311]: 11. Itching (Eye/Nose)
+                      - generic [ref=e312]:
+                        - button "yes Yes" [ref=e313] [cursor=pointer]:
+                          - img "yes" [ref=e315]
+                          - text: "Yes"
+                        - button "no No" [ref=e316] [cursor=pointer]:
+                          - img "no" [ref=e318]
+                          - text: "No"
+                    - generic [ref=e320]:
+                      - generic [ref=e321]: 12. Sneezing
+                      - generic [ref=e322]:
+                        - button "yes Yes" [ref=e323] [cursor=pointer]:
+                          - img "yes" [ref=e325]
+                          - text: "Yes"
+                        - button "no No" [ref=e326] [cursor=pointer]:
+                          - img "no" [ref=e328]
+                          - text: "No"
+                    - generic [ref=e330]:
+                      - generic [ref=e331]: 13. Headache
+                      - generic [ref=e332]:
+                        - button "yes Yes" [ref=e333] [cursor=pointer]:
+                          - img "yes" [ref=e335]
+                          - text: "Yes"
+                        - button "no No" [ref=e336] [cursor=pointer]:
+                          - img "no" [ref=e338]
+                          - text: "No"
+                    - generic [ref=e340]:
+                      - generic [ref=e341]: 14. Tremor
+                      - generic [ref=e342]:
+                        - button "yes Yes" [ref=e343] [cursor=pointer]:
+                          - img "yes" [ref=e345]
+                          - text: "Yes"
+                        - button "no No" [ref=e346] [cursor=pointer]:
+                          - img "no" [ref=e348]
+                          - text: "No"
+                    - generic [ref=e350]:
+                      - generic [ref=e351]: 15. Facial pain
+                      - generic [ref=e352]:
+                        - button "yes Yes" [ref=e353] [cursor=pointer]:
+                          - img "yes" [ref=e355]
+                          - text: "Yes"
+                        - button "no No" [ref=e356] [cursor=pointer]:
+                          - img "no" [ref=e358]
+                          - text: "No"
+                    - generic [ref=e360]:
+                      - generic [ref=e361]: 16. Heat / Cold intolerance
+                      - generic [ref=e362]:
+                        - button "yes Yes" [ref=e363] [cursor=pointer]:
+                          - img "yes" [ref=e365]
+                          - text: "Yes"
+                        - button "no No" [ref=e366] [cursor=pointer]:
+                          - img "no" [ref=e368]
+                          - text: "No"
+                    - generic [ref=e370]:
+                      - generic [ref=e371]: 17. Increase in quantity of urine output
+                      - generic [ref=e372]:
+                        - button "yes Yes" [ref=e373] [cursor=pointer]:
+                          - img "yes" [ref=e375]
+                          - text: "Yes"
+                        - button "no No" [ref=e376] [cursor=pointer]:
+                          - img "no" [ref=e378]
+                          - text: "No"
+                    - generic [ref=e380]:
+                      - generic [ref=e381]: 18. Increase in frequency of urination
+                      - generic [ref=e382]:
+                        - button "yes Yes" [ref=e383] [cursor=pointer]:
+                          - img "yes" [ref=e385]
+                          - text: "Yes"
+                        - button "no No" [ref=e386] [cursor=pointer]:
+                          - img "no" [ref=e388]
+                          - text: "No"
+                    - generic [ref=e390]:
+                      - generic [ref=e391]: 19. Polydipsia
+                      - generic [ref=e392]:
+                        - button "yes Yes" [ref=e393] [cursor=pointer]:
+                          - img "yes" [ref=e395]
+                          - text: "Yes"
+                        - button "no No" [ref=e396] [cursor=pointer]:
+                          - img "no" [ref=e398]
+                          - text: "No"
+                    - generic [ref=e400]:
+                      - generic [ref=e401]: 20. Polyphagia
+                      - generic [ref=e402]:
+                        - button "yes Yes" [ref=e403] [cursor=pointer]:
+                          - img "yes" [ref=e405]
+                          - text: "Yes"
+                        - button "no No" [ref=e406] [cursor=pointer]:
+                          - img "no" [ref=e408]
+                          - text: "No"
+                    - generic [ref=e410]:
+                      - generic [ref=e411]: 21. Other [describe]
+                      - generic [ref=e412]:
+                        - button "yes Yes" [ref=e413] [cursor=pointer]:
+                          - img "yes" [ref=e415]
+                          - text: "Yes"
+                        - button "no No" [ref=e416] [cursor=pointer]:
+                          - img "no" [ref=e418]
+                          - text: "No"
+                  - button "Submit" [ref=e420] [cursor=pointer]
+  - region "Notifications Alt+T"
+```

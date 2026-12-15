@@ -1,0 +1,7 @@
+where      : option "Productive (With sputum)" not offered
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 4/7
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Color of sputum","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Submit"]
+paragraphs : ["Smell or Taste disorder*","Smell only","Since when have you had this symptom?*","3 hours","How did the symptom start?*","Very sudden","Smell and taste disorder questions","Question 4/7","Question 1/6","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\"","textarea[textarea] placeholder=\"Enter dry\""]
+page end   : daily activities Yes No 7. Fever Yes No 8. Cough Yes No Dry Productive (With sputum) Select any one Color of sputum 9. Nasal discharge Yes No 10. Nasal congestion/Stuffy nose Yes No 11. Itching (Eye/Nose) Yes No 12. Sneezing Yes No 13. Headache Yes No 14. Tremor Yes No 15. Facial pain Yes No 16. Heat / Cold intolerance Yes No 17. Increase in quantity of urine output Yes No 18. Increase in frequency of urination Yes No 19. Polydipsia Yes No 20. Polyphagia Yes No 21. Other [describe] Yes No Submit
