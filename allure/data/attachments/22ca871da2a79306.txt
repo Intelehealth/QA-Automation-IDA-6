@@ -1,0 +1,7 @@
+where      : waiting for Question 2
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 1/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Urine color change","Abnormal urine volume*","Dysuria","Increase in Frequency/urgency","Voiding difficulty","Sense of incomplete voiding","Urinary incontinence","Orange-brown-black","Red-brown","Blue-green","Other (Describe)","Submit"]
+paragraphs : ["Urine disturbance questions","Question 1/9","Question 1/10","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\" value=\"Dark green\""]
+page end   : itals > Visit Reason Start Visit Automation Test179743220773726626 • M 2/4 Visit Reason : Urine disturbance Assessment Progress LIVE 0% Urine disturbance questions Question 1/9 Describe the urinary disturbance you are experiencing* Select one or more Urine color change Abnormal urine volume* Dysuria Increase in Frequency/urgency Voiding difficulty Sense of incomplete voiding Urinary incontinence Urine color change Select one or more Orange-brown-black Red-brown Blue-green Other (Describe) Submit
