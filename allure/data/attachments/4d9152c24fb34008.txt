@@ -1,0 +1,7 @@
+where      : Trauma should ask when it happened or the site
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 4/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Phychogenic disease (Depression / Anxiety)","Chronic kidney disease","Chronic liver disease","Dementia","Parkinson's disease","Trauma","None","Submit"]
+paragraphs : ["Since when have you had this symptom?*","3 hours","How did the symptom start?*","Gradual","Do you have the following symptom(s)?*","Patient denies","Muscle weakness, Paresthesia, Dizziness/Lightheadedness, Vertigo, Sudden urge to urinate, Involuntary passing of urine/Urine leakage, Stiffness in the legs, Joint pain, Fatigue, Anxiety, Other [describe].","Gait and balance disorder questions","Question 4/9","Question 1/14","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\"","input[text] placeholder=\"Select date\"","textarea[textarea] placeholder=\"Describe...\""]
+page end   : Muscle weakness, Paresthesia, Dizziness/Lightheadedness, Vertigo, Sudden urge to urinate, Involuntary passing of urine/Urine leakage, Stiffness in the legs, Joint pain, Fatigue, Anxiety, Other [describe]. Gait and balance disorder questions Question 4/9 Have you ever been diagnosed with any of the following specific diseases?* Select any one Phychogenic disease (Depression / Anxiety) Chronic kidney disease Chronic liver disease Dementia Parkinson's disease Trauma None When Site (Describe) Submit

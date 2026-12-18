@@ -1,0 +1,7 @@
+where      : The involvement question should offer both options in the questionnaire
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 3/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","No","Yes","Yes","No","Yes","No","Yes","No","Submit"]
+paragraphs : ["Since when have you had this symptom?*","3 hours","How did the symptom start?*","Gradual","Gait and balance disorder questions","Question 3/9","Question 1/14","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\"","textarea[textarea] placeholder=\"Describe...\"","textarea[textarea] placeholder=\"Describe...\""]
+page end   : he following symptom(s)?* Select yes or no 1. Muscle weakness Yes No 2. Paresthesia Yes No 3. Dizziness/Lightheadedness Yes No 4. Vertigo Yes No 5. Sudden urge to urinate Yes No 6. Involuntary passing of urine/Urine leakage Yes No 7. Stiffness in the legs Yes No 8. Joint pain Yes No Single joint [Describe which joint] Multiple joints [Describe which joints] Does the pain move to other parts of the body? Select any one No Yes 9. Fatigue Yes No 10. Anxiety Yes No 11. Other [describe] Yes No Submit

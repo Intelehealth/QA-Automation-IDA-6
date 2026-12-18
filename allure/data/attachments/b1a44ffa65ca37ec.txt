@@ -1,0 +1,7 @@
+where      : Paresthesia = Yes should ask the characteristics, the progression and the affected areas
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 3/9
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Yes","No","Yes","No","Numbness","Burning","Prickling","Tingling","Itching","Sensory loss","Metallic taste","Other (Describe)","Stays the same (Static)","Gradually increasing (Progressive)","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Yes","No","Submit"]
+paragraphs : ["Since when have you had this symptom?*","3 hours","How did the symptom start?*","Gradual","Gait and balance disorder questions","Question 3/9","Question 1/14","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\"","textarea[textarea] placeholder=\"Describe...\""]
+page end   : rickling Tingling Itching Sensory loss Metallic taste Other (Describe) Does the sensation stay the same or is it gradually increasing?* Select any one Stays the same (Static) Gradually increasing (Progressive) Affected areas (Describe) 3. Dizziness/Lightheadedness Yes No 4. Vertigo Yes No 5. Sudden urge to urinate Yes No 6. Involuntary passing of urine/Urine leakage Yes No 7. Stiffness in the legs Yes No 8. Joint pain Yes No 9. Fatigue Yes No 10. Anxiety Yes No 11. Other [describe] Yes No Submit

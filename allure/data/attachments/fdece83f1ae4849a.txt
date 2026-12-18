@@ -1,7 +1,0 @@
-where      : option "None" not offered
-url        : https://dev.intelehealth.org/hwwebapp/#/ayu
-question   : Question 1/9
-buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Urine color change","Abnormal urine volume*","Dysuria","Increase in Frequency/urgency","Voiding difficulty","Sense of incomplete voiding","Urinary incontinence","Voiding difficulty","Sense of incomplete voiding","Yes","No","Submit"]
-paragraphs : ["Urine disturbance questions","Question 1/9","Question 1/10","Is there jaundice?*","References:","Select any one","Question 1/8"]
-entries    : ["input[text] placeholder=\"Patient Search\""]
-page end   : s > Visit Reason Start Visit Automation Test179743479619520026 • M 2/4 Visit Reason : Urine disturbance Assessment Progress LIVE 0% Urine disturbance questions Question 1/9 Describe the urinary disturbance you are experiencing* Select one or more Urine color change Abnormal urine volume* Dysuria Increase in Frequency/urgency Voiding difficulty Sense of incomplete voiding Urinary incontinence Voiding difficulty Sense of incomplete voiding Any dribble after urination?* Select any one Yes No Submit
