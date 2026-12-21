@@ -1,0 +1,317 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - complementary [ref=e6]:
+      - button [ref=e7]
+      - generic [ref=e8]:
+        - img "hero" [ref=e10]
+        - link "Add Patients" [ref=e12] [cursor=pointer]:
+          - /url: "#/patient/add"
+          - generic [ref=e15]: Add Patients
+        - navigation [ref=e16]:
+          - generic [ref=e17]:
+            - link "Home Home" [ref=e18] [cursor=pointer]:
+              - /url: "#/dashboard"
+              - img "Home" [ref=e19]
+              - generic [ref=e20]: Home
+            - link "Achievements Achievements" [ref=e21] [cursor=pointer]:
+              - /url: "#/achievement-ui"
+              - img "Achievements" [ref=e22]
+              - generic [ref=e23]: Achievements
+            - link "Help & Support Help & Support" [ref=e24] [cursor=pointer]:
+              - /url: "#/help"
+              - img "Help & Support" [ref=e25]
+              - generic [ref=e26]: Help & Support
+            - link "Educational Videos Educational Videos" [ref=e27] [cursor=pointer]:
+              - /url: "#/educational-videos"
+              - img "Educational Videos" [ref=e28]
+              - generic [ref=e29]: Educational Videos
+            - link "Settings Settings" [ref=e30] [cursor=pointer]:
+              - /url: "#/settings"
+              - img "Settings" [ref=e31]
+              - generic [ref=e32]: Settings
+            - link "About us About us" [ref=e33] [cursor=pointer]:
+              - /url: "#/about-us"
+              - img "About us" [ref=e34]
+              - generic [ref=e35]: About us
+        - navigation [ref=e37]:
+          - generic [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e40]: Log-out
+    - main [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e46]:
+          - generic [ref=e50]:
+            - generic:
+              - generic:
+                - img "search"
+            - combobox "Patient Search" [ref=e51]
+          - generic [ref=e53]:
+            - img "Location" [ref=e54]
+            - generic [ref=e55]: Telemedicine Clinic 1
+          - generic [ref=e56]:
+            - link "Notification" [ref=e57] [cursor=pointer]:
+              - /url: "#/notifications"
+              - img "Notification" [ref=e58]
+            - link "Profile" [ref=e59] [cursor=pointer]:
+              - /url: "#/profile"
+              - img "Profile" [ref=e60]
+        - generic [ref=e61]:
+          - navigation "Breadcrumb" [ref=e62]:
+            - list [ref=e63]:
+              - listitem [ref=e64]:
+                - link "Dashboard" [ref=e65] [cursor=pointer]:
+                  - /url: "#/dashboard"
+              - listitem [ref=e66]:
+                - generic [ref=e67]: ">"
+                - button "Add Patient" [ref=e68] [cursor=pointer]
+              - listitem [ref=e69]:
+                - generic [ref=e70]: ">"
+                - button "Patient Details" [ref=e71] [cursor=pointer]
+              - listitem [ref=e72]:
+                - generic [ref=e73]: ">"
+                - button "Start Visit" [ref=e74] [cursor=pointer]
+              - listitem [ref=e75]:
+                - generic [ref=e76]: ">"
+                - button "Vitals" [ref=e77] [cursor=pointer]
+              - listitem [ref=e78]:
+                - generic [ref=e79]: ">"
+                - generic [ref=e80]: Visit Reason
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - img "Ayu Loader" [ref=e85]
+              - text: Start Visit
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - text: Automation Test1797834828187687
+                - generic [ref=e89]: 26 • M
+              - generic [ref=e90]: "2/4 Visit Reason : Visual impairment"
+            - generic [ref=e93]:
+              - generic [ref=e94]: Assessment Progress
+              - generic [ref=e95]: LIVE
+              - generic [ref=e97]: 64%
+            - generic [ref=e116]:
+              - generic [ref=e119]:
+                - img "Answered" [ref=e122]
+                - generic [ref=e124]:
+                  - button "Edit answer" [ref=e125]:
+                    - img "Edit" [ref=e126]
+                  - generic [ref=e127]:
+                    - paragraph [ref=e128]: Involvement*
+                    - paragraph [ref=e129]: Both eyes
+                    - generic [ref=e131]:
+                      - img [ref=e133]
+                      - generic [ref=e135]:
+                        - paragraph [ref=e136]: Both eyes
+                        - paragraph [ref=e137]: Equal in both eyes
+              - generic [ref=e140]:
+                - img "Answered" [ref=e143]
+                - generic [ref=e145]:
+                  - button "Edit answer" [ref=e146]:
+                    - img "Edit" [ref=e147]
+                  - generic [ref=e148]:
+                    - paragraph [ref=e149]: Describe the vision problem you are experiencing*
+                    - paragraph [ref=e150]: Blurred(Cloudy) vision
+                    - generic [ref=e152]:
+                      - img [ref=e154]
+                      - generic [ref=e156]:
+                        - paragraph [ref=e157]: Blurred(Cloudy) vision
+                        - paragraph [ref=e158]: Myopia (near-sighted)
+              - generic [ref=e161]:
+                - img "Answered" [ref=e164]
+                - generic [ref=e166]:
+                  - button "Edit answer" [ref=e167]:
+                    - img "Edit" [ref=e168]
+                  - generic [ref=e169]:
+                    - paragraph [ref=e170]: Since when have you had this symptom?*
+                    - paragraph [ref=e171]: 3 hours
+              - generic [ref=e174]:
+                - img "Answered" [ref=e177]
+                - generic [ref=e179]:
+                  - button "Edit answer" [ref=e180]:
+                    - img "Edit" [ref=e181]
+                  - generic [ref=e182]:
+                    - paragraph [ref=e183]: How did the symptom start?*
+                    - paragraph [ref=e184]: Very sudden
+              - generic [ref=e187]:
+                - img "Answered" [ref=e190]
+                - generic [ref=e192]:
+                  - button "Edit answer" [ref=e193]:
+                    - img "Edit" [ref=e194]
+                  - generic [ref=e195]:
+                    - paragraph [ref=e196]: How has the symptom progressed?*
+                    - paragraph [ref=e197]: Transient
+                    - generic [ref=e199]:
+                      - img [ref=e201]
+                      - generic [ref=e203]:
+                        - paragraph [ref=e204]: Duration
+                        - paragraph [ref=e205]: < 1minute
+              - generic [ref=e208]:
+                - img "Answered" [ref=e211]
+                - generic [ref=e213]:
+                  - button "Edit answer" [ref=e214]:
+                    - img "Edit" [ref=e215]
+                  - generic [ref=e216]:
+                    - paragraph [ref=e217]: Do you have the following symptom(s)?*
+                    - generic [ref=e218]:
+                      - paragraph [ref=e219]: Patient reports
+                      - paragraph [ref=e220]: Paresthesia - Characteristics - Numbness; Progression - Stays the same (Static); Affected areas (Describe) - Both hands.
+                    - generic [ref=e221]:
+                      - paragraph [ref=e222]: Patient denies
+                      - paragraph [ref=e223]: Muscle weakness, Difficulty hearing, Slurred/slow speech , Drooping eyelids, Vertigo, Palpitations, Headache, Eye pain, Fever, Light flashes, Heat / Cold intolerance, Increase in quantity of urine output, Increase in frequency of urination, Polydipsia, Polyphagia, Weight Change (kg), Other [describe].
+              - generic [ref=e226]:
+                - img "Answered" [ref=e229]
+                - generic [ref=e231]:
+                  - button "Edit answer" [ref=e232]:
+                    - img "Edit" [ref=e233]
+                  - generic [ref=e234]:
+                    - paragraph [ref=e235]: Have you ever been diagnosed with specific diseases?*
+                    - paragraph [ref=e236]: None
+              - generic [ref=e239]:
+                - img "Question Icon" [ref=e241]
+                - generic [ref=e243]:
+                  - paragraph [ref=e244]: Visual impairment questions
+                  - paragraph [ref=e245]: Question 8/11
+                  - generic [ref=e246]:
+                    - generic [ref=e247]: Have you been exposed to any toxic agents like smoke from cooking fire, pesticide, coolant, antifreeze, etc.?*
+                    - generic [ref=e248]: Select any one
+                    - generic [ref=e249]:
+                      - button "Yes" [ref=e250] [cursor=pointer]:
+                        - generic [ref=e251]: "Yes"
+                      - button "Recent consumption of country liquor" [ref=e252] [cursor=pointer]:
+                        - generic [ref=e253]: Recent consumption of country liquor
+                      - button "No" [ref=e254] [cursor=pointer]:
+                        - generic [ref=e255]: "No"
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - img [ref=e260]
+                      - generic [ref=e263]:
+                        - generic [ref=e264]: "[Describe the agent]"
+                        - textbox "[Describe the agent]" [active] [ref=e265]:
+                          - /placeholder: Describe...
+                          - text: Pesticide
+                    - generic [ref=e266]:
+                      - img [ref=e267]
+                      - generic [ref=e270]:
+                        - generic [ref=e271]: When
+                        - generic [ref=e272]:
+                          - generic [ref=e273]:
+                            - combobox [ref=e274] [cursor=pointer]:
+                              - option "Number" [disabled] [selected]
+                              - option "1"
+                              - option "2"
+                              - option "3"
+                              - option "4"
+                              - option "5"
+                              - option "6"
+                              - option "7"
+                              - option "8"
+                              - option "9"
+                              - option "10"
+                              - option "11"
+                              - option "12"
+                              - option "13"
+                              - option "14"
+                              - option "15"
+                              - option "16"
+                              - option "17"
+                              - option "18"
+                              - option "19"
+                              - option "20"
+                              - option "21"
+                              - option "22"
+                              - option "23"
+                              - option "24"
+                              - option "25"
+                              - option "26"
+                              - option "27"
+                              - option "28"
+                              - option "29"
+                              - option "30"
+                              - option "31"
+                              - option "32"
+                              - option "33"
+                              - option "34"
+                              - option "35"
+                              - option "36"
+                              - option "37"
+                              - option "38"
+                              - option "39"
+                              - option "40"
+                              - option "41"
+                              - option "42"
+                              - option "43"
+                              - option "44"
+                              - option "45"
+                              - option "46"
+                              - option "47"
+                              - option "48"
+                              - option "49"
+                              - option "50"
+                              - option "51"
+                              - option "52"
+                              - option "53"
+                              - option "54"
+                              - option "55"
+                              - option "56"
+                              - option "57"
+                              - option "58"
+                              - option "59"
+                              - option "60"
+                              - option "61"
+                              - option "62"
+                              - option "63"
+                              - option "64"
+                              - option "65"
+                              - option "66"
+                              - option "67"
+                              - option "68"
+                              - option "69"
+                              - option "70"
+                              - option "71"
+                              - option "72"
+                              - option "73"
+                              - option "74"
+                              - option "75"
+                              - option "76"
+                              - option "77"
+                              - option "78"
+                              - option "79"
+                              - option "80"
+                              - option "81"
+                              - option "82"
+                              - option "83"
+                              - option "84"
+                              - option "85"
+                              - option "86"
+                              - option "87"
+                              - option "88"
+                              - option "89"
+                              - option "90"
+                              - option "91"
+                              - option "92"
+                              - option "93"
+                              - option "94"
+                              - option "95"
+                              - option "96"
+                              - option "97"
+                              - option "98"
+                              - option "99"
+                              - option "100"
+                            - generic:
+                              - img
+                          - generic [ref=e275]:
+                            - combobox [ref=e276] [cursor=pointer]:
+                              - option "Duration Type" [disabled] [selected]
+                              - option "Hours"
+                              - option "Days"
+                              - option "Weeks"
+                              - option "Months"
+                              - option "Years"
+                            - generic:
+                              - img
+                  - button "Submit" [ref=e278] [cursor=pointer]
+  - region "Notifications Alt+T"
+```
