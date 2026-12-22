@@ -1,0 +1,7 @@
+where      : waiting for Question 7
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 6/7
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Yes [Describe]","None"]
+paragraphs : ["Colour*","Bright red","Since when have you had this symptom?*","3 hours","How many episodes have happened (approximate)?*","2","Appearance","Red staining","Do you have the following symptom(s)?*","Patient denies","Black/tarry stool, Dizziness/Lightheadedness, Fainting/Loss of conciousness, Palpitations, Abdominal pain, Acidity, Indigestion, Jaundice, Other [describe].","Vomiting Blood questions","Question 6/7","Question 1/11","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\" value=\"Antacid tablets\""]
+page end   :  many episodes have happened (approximate)?* 2 Appearance Red staining Do you have the following symptom(s)?* Patient denies Black/tarry stool, Dizziness/Lightheadedness, Fainting/Loss of conciousness, Palpitations, Abdominal pain, Acidity, Indigestion, Jaundice, Other [describe]. Vomiting Blood questions Question 6/7 Have you taken any treatment (including self-medication or home remedies) or seen any health provider for this problem before coming here today?* Select any one Yes [Describe] None

@@ -1,0 +1,7 @@
+where      : waiting for Question 3
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 2/10
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Face","Scalp","Hands","Feet","Palms/soles","Legs","Skin creases(Elbow folds/behind the knees)","Trunk","Other (Describe)","Submit"]
+paragraphs : ["Type of the skin lesion*","Skin rash","Skin disorder questions","Question 2/10","Question 1/7","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\" value=\"Neck\""]
+page end   : ackandNeckPain NeckPain BackPain (M, 26) Telemedicine Clinic 1 Dashboard > Add Patient > Patient Details > Start Visit > Vitals > Visit Reason Start Visit Automation Test179792802317563726 • M 2/4 Visit Reason : Skin disorder Assessment Progress LIVE 10% Type of the skin lesion* Skin rash Skin disorder questions Question 2/10 Which part of your body has the problem?* Select one or more Face Scalp Hands Feet Palms/soles Legs Skin creases(Elbow folds/behind the knees) Trunk Other (Describe) Submit

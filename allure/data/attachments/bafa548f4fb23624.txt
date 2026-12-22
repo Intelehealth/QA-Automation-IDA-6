@@ -1,7 +1,0 @@
-where      : waiting for Question 2
-url        : https://dev.intelehealth.org/hwwebapp/#/ayu
-question   : Question 1/10
-buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Eczematous skin","Skin rash","Vesiculobullous skin","Subcutaneous nodules","Other (Describe)","Submit"]
-paragraphs : ["Skin disorder questions","Question 1/10","Question 1/7","Is there jaundice?*","References:","Select any one","Question 1/8"]
-entries    : ["input[text] placeholder=\"Patient Search\" value=\"Pigmented patch\""]
-page end   : Patients (0 results) No results found Telemedicine Clinic 1 Dashboard > Add Patient > Patient Details > Start Visit > Vitals > Visit Reason Start Visit Automation Test179783447861811026 • M 2/4 Visit Reason : Skin disorder Assessment Progress LIVE 0% Skin disorder questions Question 1/10 Type of the skin lesion* Select one or more Eczematous skin Skin rash Vesiculobullous skin Subcutaneous nodules Other (Describe) Submit

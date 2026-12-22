@@ -1,0 +1,7 @@
+where      : waiting for Question 2
+url        : https://dev.intelehealth.org/hwwebapp/#/ayu
+question   : Question 1/7
+buttons    : ["Add Patient","Patient Details","Start Visit","Vitals","Bright red","Brownish","Other [Describe]"]
+paragraphs : ["Vomiting Blood questions","Question 1/7","Question 1/11","Is there jaundice?*","References:","Select any one","Question 1/8"]
+entries    : ["input[text] placeholder=\"Patient Search\" value=\"Dark coffee-ground colour\""]
+page end   : Patients (0 results) No results found Telemedicine Clinic 1 Dashboard > Add Patient > Patient Details > Start Visit > Vitals > Visit Reason Start Visit Automation Test179792126252239626 • M 2/4 Visit Reason : Vomiting Blood Assessment Progress LIVE 0% Vomiting Blood questions Question 1/7 Colour* Select any one Bright red Brownish Other [Describe]
