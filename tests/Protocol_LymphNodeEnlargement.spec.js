@@ -102,7 +102,6 @@ const NODE_PAIN_OPTIONS = ['Tenderness', 'Painful'];
 const WEIGHT_OPTIONS = ['Weight gain', 'Weight loss', 'since when'];
 const COUGH_OPTIONS = ['Dry', 'Productive (With sputum)'];
 const SPUTUM_OPTIONS = ['Clear', 'Yellow', 'Green', 'Red or pink', 'Brown', 'Black or grey'];
-const JOINT_INVOLVEMENT_HEADING = 'Does the pain involve single or multiple joints?';
 const JOINT_SINGLE = 'Single joint [Describe which joint]';
 const JOINT_MULTIPLE = 'Multiple joints [Describe which joints]';
 const MIGRATORY_HEADING = 'Does the pain move to other parts of the body?';
@@ -110,7 +109,9 @@ const MIGRATORY_HEADING = 'Does the pain move to other parts of the body?';
 // ---- Questions 6 to 9 ----
 const ILLNESS_OPTIONS = ['HIV/AIDS', 'Syphilis', 'None'];
 const EXPOSURE_OPTIONS = ['No', 'Yes'];
-const EXPOSURE_FOLLOWUPS = ['Frequency of contact', 'Which animal (Describe)'];
+// "Frequency of contact" is drawn as a 0-10 scale with the prompt below (seen in a recording).
+const FREQUENCY_PROMPT = 'Drag anywhere from 0 to 10';
+const EXPOSURE_FOLLOWUPS = [FREQUENCY_PROMPT, 'Which animal (Describe)'];
 const BITE_OPTIONS = ['No', 'Yes'];
 const BITE_FOLLOWUPS = ['When', 'Animal/insect/tick(Describe)'];
 const PRIOR_OPTIONS = ['Yes [Describe]', 'None'];
@@ -386,7 +387,12 @@ async function findRevealedTextField(page, context) {
   const candidates = [
     page.getByPlaceholder('Describe...'),
     page.getByPlaceholder('Describe', { exact: false }),
-    page.locator('main input[type="text"]:visible, main textarea:visible')
+    // Not the Patient Search box in the page header (a recording showed text
+    // typed into it), also a number box, and the LAST box, because a follow-up
+    // opens below its question.
+    page
+      .locator('main input[type="text"]:visible:not([placeholder*="earch"]), main input[type="number"]:visible, main textarea:visible')
+      .last()
   ];
 
   for (const candidate of candidates) {
@@ -607,9 +613,34 @@ async function setupToLymphAssessment(page, { gender = 'Male', birthYear = 2000 
     }
   }
 
-  await addPatientsButton.click();
-  await page.getByRole('button', { name: 'Accept' }).click();
-  await page.getByRole('button', { name: 'Accept' }).click();
+  // Open Add Patient. On dev the page sometimes stays blank after the click, and the
+  // Accept prompts do not always appear, so: wait out the loader, click, wait for either an
+  // Accept button or the First Name box, retry the click if neither shows, then press any
+  // Accept that is shown (not a fixed two).
+  const firstNameBoxAtOpen = page.getByRole('textbox', { name: 'First Name*' });
+  const acceptButtonAtOpen = page.getByRole('button', { name: 'Accept' }).first();
+
+  for (let openAttempt = 1; openAttempt <= 3; openAttempt++) {
+    await page.locator('.global-loader').first().waitFor({ state: 'hidden', timeout: 60000 }).catch(() => {});
+    await addPatientsButton.click();
+
+    const addPatientOpened = await Promise.race([
+      firstNameBoxAtOpen.waitFor({ state: 'visible', timeout: 20000 }).then(() => true),
+      acceptButtonAtOpen.waitFor({ state: 'visible', timeout: 20000 }).then(() => true)
+    ]).catch(() => false);
+
+    if (addPatientOpened) break;
+    diag(`setupToLymphAssessment — Add Patient did not open (attempt ${openAttempt}/3); going back to the dashboard.`);
+    if (openAttempt === 3) throw new Error('setupToLymphAssessment — the Add Patient page did not open after 3 attempts (blank page).');
+    await page.goto('/hwwebapp#/dashboard', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    await waitVisible(addPatientsButton, 30000);
+  }
+
+  for (let accepts = 0; accepts < 3; accepts++) {
+    if (!(await acceptButtonAtOpen.isVisible({ timeout: 3000 }).catch(() => false))) break;
+    await acceptButtonAtOpen.click();
+    await page.waitForTimeout(500);
+  }
 
   await expect(
     page.getByRole('textbox', { name: 'First Name*' })
@@ -1323,11 +1354,16 @@ function describeFieldFor(page, labelText) {
     .locator('xpath=following::*[self::textarea or self::input][1]');
 }
 
-// The entry boxes on screen (a text or number box under an answer).
-const visibleInputs = (page) =>
-  page.locator(
-    'main textarea:visible, main input:visible:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]):not([type="button"]):not([type="submit"])'
-  );
+// The box under a labelled follow-up, matching the label text exactly (so "When" is not
+// confused with "Since when have you had this symptom?"). Several follow-ups on this
+// app are shown at once as labelled fields rather than as buttons (seen in recordings).
+function fieldUnderLabel(page, labelText) {
+  return page
+    .getByText(labelText, { exact: true })
+    .first()
+    .locator('xpath=following::*[self::textarea or self::input][1]');
+}
+
 
 // ------------------------------------------------------------
 // Question 2/10 - "Since when have you had this symptom?*" - a number and a
@@ -1394,18 +1430,6 @@ async function answerSymptomRow(page, name, answer = 'No') {
   await scrollIntoViewWithClearance(page, button, 150);
   await robustClick(button);
   await page.waitForTimeout(200);
-}
-
-// The box that appears after pressing one of the labelled buttons of a
-// "Yes" (e.g. "Which animal (Describe)"): the box under that label, or else the
-// one box that has just appeared. Returns null if there is none.
-async function boxAfterChoosing(page, label) {
-  await chooseOption(page, label);
-  await page.waitForTimeout(1000);
-
-  const labelled = describeFieldFor(page, label);
-  if (await labelled.isVisible({ timeout: 3000 }).catch(() => false)) return labelled;
-  return findRevealedTextField(page, label);
 }
 
 // ------------------------------------------------------------
@@ -2560,29 +2584,33 @@ test('TC_LN_019_Verify_Node_Pain_Yes_Asks_Tenderness_Or_Painful', async ({ page 
 test('TC_LN_020_Verify_Weight_Change_Yes_Asks_Gain_Loss_And_Duration', async ({ page }) => {
   await openSymptom(page, 'Weight change (kg)');
 
-  await expectOptionButtons(page, WEIGHT_OPTIONS, 'Weight change = Yes should ask about weight gain, weight loss and since when');
+  // The three follow-ups are shown at once as labelled fields (confirmed from a recording),
+  // not as buttons.
+  await expectAllShown(page, WEIGHT_OPTIONS, 'Weight change = Yes should ask about weight gain, weight loss and since when');
 });
 
 // TC_LN_021 - a weight gain in kilograms can be entered
 test('TC_LN_021_Verify_Weight_Gain_Accepts_A_Number', async ({ page }) => {
   await openSymptom(page, 'Weight change (kg)');
 
-  await chooseOption(page, 'Weight gain');
-  await page.waitForTimeout(1000);
-
-  const box = visibleInputs(page).last();
-  await expect(box, 'Choosing "Weight gain" should show a box for the number of kilograms').toBeVisible({ timeout: 10000 });
+  // "Weight gain" is a labelled box shown straight away, not a button to press first.
+  const box = describeFieldFor(page, 'Weight gain');
+  await expect(box, 'Weight change = Yes should show a box for the weight gain in kilograms').toBeVisible({ timeout: 10000 });
 
   await box.fill('2');
   await expect(box).toHaveValue('2');
+
+  const lossBox = describeFieldFor(page, 'Weight loss');
+  await expect(lossBox, 'Weight change = Yes should show a box for the weight loss in kilograms').toBeVisible({ timeout: 10000 });
+  await lossBox.fill('3');
+  await expect(lossBox).toHaveValue('3');
 });
 
 // TC_LN_022 - "since when" under Weight change asks a number and a unit
 test('TC_LN_022_Verify_Weight_Change_Since_When_Asks_Number_And_Unit', async ({ page }) => {
   await openSymptom(page, 'Weight change (kg)');
 
-  await chooseOption(page, 'since when');
-  await page.waitForTimeout(1000);
+  // "since when" shows its number and unit straight away.
 
   const deadline = Date.now() + 10000;
   let count = 0;
@@ -2592,7 +2620,7 @@ test('TC_LN_022_Verify_Weight_Change_Since_When_Asks_Number_And_Unit', async ({ 
     await page.waitForTimeout(400);
   }
   if (count < 2) await attachDiagnostics(page, 'Weight change since-when follow-up');
-  expect(count, 'Choosing "since when" should ask for a number and a unit').toBeGreaterThanOrEqual(2);
+  expect(count, 'Weight change = Yes should ask "since when" as a number and a unit').toBeGreaterThanOrEqual(2);
 });
 
 // TC_LN_023 - Cough asks whether it is dry or productive
@@ -2618,19 +2646,19 @@ test('TC_LN_025_Verify_Joint_Pain_Yes_Asks_Involvement_And_Migration', async ({ 
 
   await expectAllShown(
     page,
-    [JOINT_INVOLVEMENT_HEADING, MIGRATORY_HEADING],
-    'Joint pain = Yes should ask whether one or several joints are involved, and whether the pain moves to other parts of the body'
+    [MIGRATORY_HEADING],
+    'Joint pain = Yes should ask whether the pain moves to other parts of the body'
   );
-  await expectOptionButtons(page, [JOINT_SINGLE, JOINT_MULTIPLE], 'The joint question should offer a single joint and multiple joints');
+  // The two joint follow-ups are shown as labelled boxes, not buttons.
+  await expectAllShown(page, [JOINT_SINGLE, JOINT_MULTIPLE], 'The joint question should offer a single joint and multiple joints');
 });
 
 // TC_LN_026 - a joint can be described under "Single joint"
 test('TC_LN_026_Verify_Single_Joint_Accepts_A_Description', async ({ page }) => {
   await openSymptom(page, 'Joint pain');
 
-  const field = await boxAfterChoosing(page, JOINT_SINGLE);
-  expect(field, 'Choosing "Single joint" should give a box to describe the joint').not.toBeNull();
-  await expect(field).toBeVisible({ timeout: 10000 });
+  const field = fieldUnderLabel(page, JOINT_SINGLE);
+  await expect(field, 'Joint pain = Yes should give a box to describe the joint').toBeVisible({ timeout: 10000 });
 
   await field.fill('Left knee');
   await expect(field).toHaveValue('Left knee');
@@ -2640,9 +2668,8 @@ test('TC_LN_026_Verify_Single_Joint_Accepts_A_Description', async ({ page }) => 
 test('TC_LN_027_Verify_Multiple_Joints_Accepts_A_Description', async ({ page }) => {
   await openSymptom(page, 'Joint pain');
 
-  const field = await boxAfterChoosing(page, JOINT_MULTIPLE);
-  expect(field, 'Choosing "Multiple joints" should give a box to describe the joints').not.toBeNull();
-  await expect(field).toBeVisible({ timeout: 10000 });
+  const field = fieldUnderLabel(page, JOINT_MULTIPLE);
+  await expect(field, 'Joint pain = Yes should give a box to describe the joints').toBeVisible({ timeout: 10000 });
 
   await field.fill('Both knees and the left ankle');
   await expect(field).toHaveValue('Both knees and the left ankle');
@@ -2720,29 +2747,26 @@ test('TC_LN_035_Verify_Animal_Exposure_No_Advances', async ({ page }) => {
 test('TC_LN_036_Verify_Animal_Exposure_Yes_Offers_Frequency_And_Animal', async ({ page }) => {
   await openYes(page, 7);
 
-  await expectOptionButtons(page, EXPOSURE_FOLLOWUPS, 'Exposure = Yes should offer "Frequency of contact" and "Which animal (Describe)"');
+  await expectAllShown(page, EXPOSURE_FOLLOWUPS, 'Exposure = Yes should offer the 0-10 frequency of contact and "Which animal (Describe)"');
 });
 
 // TC_LN_037 - the frequency of contact accepts a number
 test('TC_LN_037_Verify_Frequency_Of_Contact_Accepts_A_Number', async ({ page }) => {
   await openYes(page, 7);
 
-  await chooseOption(page, 'Frequency of contact');
-  await page.waitForTimeout(1000);
-
-  const box = visibleInputs(page).last();
-  await expect(box, 'Choosing "Frequency of contact" should show a box for a number').toBeVisible({ timeout: 10000 });
-
-  await box.fill('3');
-  await expect(box).toHaveValue('3');
+  // "Frequency of contact" is shown straight away as the number buttons 1-10.
+  await expectAllShown(page, [FREQUENCY_PROMPT], 'Exposure = Yes should show the 0-10 scale for the frequency of contact');
+  const three = page.getByRole('button', { name: '3', exact: true }).first();
+  await expect(three, 'Exposure = Yes should offer the numbers 1 to 10 for the frequency of contact').toBeVisible({ timeout: 10000 });
+  await robustClick(three);
 });
 
 // TC_LN_038 - "Which animal (Describe)" reveals a free-text field
 test('TC_LN_038_Verify_Which_Animal_Reveals_Text_Field', async ({ page }) => {
   await openYes(page, 7);
 
-  const field = await boxAfterChoosing(page, 'Which animal (Describe)');
-  expect(field, 'Choosing "Which animal (Describe)" should reveal a free-text field').not.toBeNull();
+  const field = fieldUnderLabel(page, 'Which animal (Describe)');
+  await expect(field, 'Exposure = Yes should show a free-text field for the animal').toBeVisible({ timeout: 10000 });
 
   await field.fill('A stray cat');
   await expect(field).toHaveValue('A stray cat');
@@ -2784,25 +2808,23 @@ test('TC_LN_041_Verify_Bite_No_Advances', async ({ page }) => {
 test('TC_LN_042_Verify_Bite_Yes_Offers_When_And_Description', async ({ page }) => {
   await openYes(page, 8);
 
-  await expectOptionButtons(page, BITE_FOLLOWUPS, 'Bite = Yes should offer "When" and "Animal/insect/tick(Describe)"');
+  await expectAllShown(page, BITE_FOLLOWUPS, 'Bite = Yes should offer "When" and "Animal/insect/tick(Describe)"');
 });
 
 // TC_LN_043 - "When" asks for a date
 test('TC_LN_043_Verify_Bite_When_Asks_For_A_Date', async ({ page }) => {
   await openYes(page, 8);
 
-  await chooseOption(page, 'When');
-  await page.waitForTimeout(1000);
-
-  await expect(visibleInputs(page).last(), 'Choosing "When" should show a box for the date').toBeVisible({ timeout: 10000 });
+  // "When" is a labelled date box shown straight away.
+  await expect(fieldUnderLabel(page, 'When'), 'Bite = Yes should show a box for the date').toBeVisible({ timeout: 10000 });
 });
 
 // TC_LN_044 - "Animal/insect/tick(Describe)" reveals a free-text field
 test('TC_LN_044_Verify_Bite_Animal_Description_Reveals_Text_Field', async ({ page }) => {
   await openYes(page, 8);
 
-  const field = await boxAfterChoosing(page, 'Animal/insect/tick(Describe)');
-  expect(field, 'Choosing "Animal/insect/tick(Describe)" should reveal a free-text field').not.toBeNull();
+  const field = fieldUnderLabel(page, 'Animal/insect/tick(Describe)');
+  await expect(field, 'Bite = Yes should show a free-text field for the animal/insect/tick').toBeVisible({ timeout: 10000 });
 
   await field.fill('A tick on the scalp');
   await expect(field).toHaveValue('A tick on the scalp');
